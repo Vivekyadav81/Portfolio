@@ -1,0 +1,48 @@
+/* CustomCursor */
+.custom-cursor {
+  width: 12px;
+  height: 12px;
+  background: var(--accent-blue);
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 99999;
+  transition: transform 0.15s ease, background 0.2s ease, width 0.2s ease, height 0.2s ease;
+  transform: translate(-50%, -50%);
+  mix-blend-mode: difference;
+}
+.custom-cursor.cursor-large {
+  width: 40px;
+  height: 40px;
+  background: rgba(79,142,247,0.3);
+  backdrop-filter: blur(4px);
+}
+.cursor-ring {
+  width: 36px;
+  height: 36px;
+  border: 1.5px solid rgba(79,142,247,0.6);
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 99998;
+  transform: translate(-50%, -50%);
+  transition: all 0.12s ease;
+}
+.cursor-ring.ring-large {
+  width: 60px;
+  height: 60px;
+  border-color: rgba(139,92,246,0.4);
+}
+
+/* ScrollProgress */
+.scroll-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 2px;
+  background: var(--gradient-main);
+  z-index: 10000;
+  border-radius: 0 1px 1px 0;
+  transition: width 0.1s linear;
+  box-shadow: 0 0 8px rgba(79,142,247,0.6);
+}
